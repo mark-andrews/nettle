@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "nettle"
+version = "0.1.0"
+description = "A minimal high-level interface to PyTorch for building, training, and evaluating standard neural network architectures."
+requires-python = ">=3.9"
+dependencies = [
+    "torch",
+    "torchvision",
+    "matplotlib",
+]
+
+[tool.setuptools]
+py-modules = ["nettle"]
